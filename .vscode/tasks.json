@@ -1,0 +1,20 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Jalankan Backend",
+      "type": "shell",
+      "command": "dotnet watch run --project backend",
+      "isBackground": true,
+      "problemMatcher": [],
+      "presentation": { "panel": "dedicated" }
+    },
+    {
+      "label": "Siapkan Flutter (sekali saja)",
+      "type": "shell",
+      "command": "flutter create . --project-name keluarga_kita && flutter pub get",
+      "options": { "cwd": "${workspaceFolder}/app" },
+      "problemMatcher": []
+    }
+  ]
+}
